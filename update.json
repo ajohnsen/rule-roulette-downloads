@@ -1,0 +1,20 @@
+{
+  "version": "0.0.1",
+  "notes": [
+    "The game now updates itself when you start it.",
+    "You can only join a host who has the same version, and the game tells you who needs to update."
+  ],
+  "size": 99124936,
+  "sha256": "9696bd717bef17d8a31b2149579c0b1331cf1748fa274048024621021826397f",
+  "patch": {
+    "file": "updates/0.0.1.patch",
+    "size": 2403528,
+    "sha256": "90dfecb98498da7f8f5c05fe7063ee04a223bf667db9b87d778b655b7180b38f",
+    "head": 4096,
+    "engine": 96725504
+  },
+  "base": {
+    "file": "RuleRoulette.exe",
+    "size": 99124936
+  }
+}
