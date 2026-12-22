@@ -1,15 +1,17 @@
 {
-  "version": "0.0.1",
+  "version": "0.0.2",
   "notes": [
-    "The game now updates itself when you start it.",
-    "You can only join a host who has the same version, and the game tells you who needs to update."
+    "10 new rules on the wheel: Moon Gravity, Jetpacks, Tied Together, Bumper Blobs, Magnets, No Brakes, Hiccups, Lights Out, Invisible and Powerup Rain.",
+    "Every rule gets a turn before one comes back.",
+    "Gold +3 gems in Gem Rush are a little rarer.",
+    "You can show your FPS and latency in the corner. Turn it on in Settings."
   ],
-  "size": 99124936,
-  "sha256": "9696bd717bef17d8a31b2149579c0b1331cf1748fa274048024621021826397f",
+  "size": 99150896,
+  "sha256": "b4b4308cc70709c6053d9bb354a4a79bf96a9d1ce37b7cc343ad77f14dbeb104",
   "patch": {
-    "file": "updates/0.0.1.patch",
-    "size": 2403528,
-    "sha256": "90dfecb98498da7f8f5c05fe7063ee04a223bf667db9b87d778b655b7180b38f",
+    "file": "updates/0.0.2.patch",
+    "size": 2429488,
+    "sha256": "41192328e6a2c0568d11e2f70fc83fe220edc3c40e4776f35c2748f71e5d0a99",
     "head": 4096,
     "engine": 96725504
   },
