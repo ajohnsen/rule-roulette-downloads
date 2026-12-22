@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      AWS_REGION: us-east-1
+      AWS_REGION: eu-north-1
       AWS_ROLE_ARN: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/rule-roulette-publish
       BUCKET: s3://ruleroulette-johnsen-dev
     steps:
